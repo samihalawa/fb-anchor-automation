@@ -398,4 +398,14 @@ await sleep(4000);
 - Never use fabricated/hardcoded group IDs — always discover via search
 - Never rely on FB search results for finding real posts (ads pollute results)
 - Never send more than 10 comments per session
+
+---
+
+## Account History, Exports & Voice Context (Unified)
+
+When drafting in an account's demonstrated voice or debugging Facebook/Messenger exports and Marketplace/group history:
+
+- Source priority: (1) current instruction and live facts → (2) live Facebook thread, listing, group, or Activity Log → (3) explicitly supplied Facebook/Drive export → (4) local `dataset_summary.json` / `facebook_ai_context.md`.
+- Strictly distinguish authored text from other people's messages and Facebook UI chrome; keep dates, prices, availability, contact details, and recipients tied to current live input.
+- Verify the exact promised layer and state any remaining export coverage gap rather than calling a partial export complete.
 - Never post identical comment text to the same group within 24h
